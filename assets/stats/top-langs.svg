@@ -10,17 +10,17 @@
   <text x="25" y="38" class="header">Most Used Languages</text>
   <mask id="bar"><rect x="25" y="0" width="350" height="8" rx="4" fill="white" /></mask>
   <g transform="translate(0, 60)" mask="url(#bar)">
-    <rect x="25.00" y="0" width="107.24" height="8" fill="#555555" />
-    <rect x="132.24" y="0" width="90.73" height="8" fill="#f34b7d" />
-    <rect x="222.97" y="0" width="66.54" height="8" fill="#3178c6" />
-    <rect x="289.51" y="0" width="33.94" height="8" fill="#3572A5" />
-    <rect x="323.45" y="0" width="28.70" height="8" fill="#e34c26" />
-    <rect x="352.15" y="0" width="22.85" height="8" fill="#89e051" />
+    <rect x="25.00" y="0" width="107.11" height="8" fill="#555555" />
+    <rect x="132.11" y="0" width="90.62" height="8" fill="#f34b7d" />
+    <rect x="222.72" y="0" width="66.45" height="8" fill="#3178c6" />
+    <rect x="289.18" y="0" width="34.14" height="8" fill="#3572A5" />
+    <rect x="323.32" y="0" width="28.66" height="8" fill="#e34c26" />
+    <rect x="351.98" y="0" width="23.02" height="8" fill="#89e051" />
   </g>
-  <g transform="translate(25, 100)"><circle cx="5" cy="-5" r="5" fill="#555555" /><text x="17" class="lang">C 30.64%</text></g>
-  <g transform="translate(200, 100)"><circle cx="5" cy="-5" r="5" fill="#f34b7d" /><text x="17" class="lang">C++ 25.92%</text></g>
-  <g transform="translate(25, 128)"><circle cx="5" cy="-5" r="5" fill="#3178c6" /><text x="17" class="lang">TypeScript 19.01%</text></g>
-  <g transform="translate(200, 128)"><circle cx="5" cy="-5" r="5" fill="#3572A5" /><text x="17" class="lang">Python 9.70%</text></g>
-  <g transform="translate(25, 156)"><circle cx="5" cy="-5" r="5" fill="#e34c26" /><text x="17" class="lang">HTML 8.20%</text></g>
-  <g transform="translate(200, 156)"><circle cx="5" cy="-5" r="5" fill="#89e051" /><text x="17" class="lang">Shell 6.53%</text></g>
+  <g transform="translate(25, 100)"><circle cx="5" cy="-5" r="5" fill="#555555" /><text x="17" class="lang">C 30.60%</text></g>
+  <g transform="translate(200, 100)"><circle cx="5" cy="-5" r="5" fill="#f34b7d" /><text x="17" class="lang">C++ 25.89%</text></g>
+  <g transform="translate(25, 128)"><circle cx="5" cy="-5" r="5" fill="#3178c6" /><text x="17" class="lang">TypeScript 18.99%</text></g>
+  <g transform="translate(200, 128)"><circle cx="5" cy="-5" r="5" fill="#3572A5" /><text x="17" class="lang">Python 9.75%</text></g>
+  <g transform="translate(25, 156)"><circle cx="5" cy="-5" r="5" fill="#e34c26" /><text x="17" class="lang">HTML 8.19%</text></g>
+  <g transform="translate(200, 156)"><circle cx="5" cy="-5" r="5" fill="#89e051" /><text x="17" class="lang">Shell 6.58%</text></g>
 </svg>
